@@ -1,3 +1,5 @@
 {
-    "editor.defaultFormatter": "ms-python.black-formatter"
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "vim.leader": "Space",
+    "python-envs.pythonProjects": []
 }
